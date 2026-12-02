@@ -49,4 +49,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ## 💡 My favorite lab
 
-8th was my favorite, sequential, binary, interpolation search and hash tables was different points to do from other labs.
+The 8th lab was my favorite; sequential, binary, and interpolation search along with hash tables had different goals compared to the other labs.
